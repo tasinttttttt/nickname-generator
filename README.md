@@ -23,3 +23,43 @@ const generator = new NicknameGenerator({
 
 console.log(generator.generate());
 ```
+
+## Output examples
+
+With the default configuration:
+
+```text
+rapid-blueberry
+```
+
+With a custom separator and uppercase style:
+
+```ts
+const generator = new NicknameGenerator({
+  separator: '_',
+  style: 'uppercase',
+  dictionary: 'fruits'
+});
+
+console.log(generator.generate());
+```
+
+```text
+AGILE_GOLD_PINEAPPLE
+```
+
+With camel-case styling:
+
+```ts
+const generator = new NicknameGenerator({
+  separator: ' ',
+  style: 'camel',
+  dictionary: 'fruits'
+});
+
+console.log(generator.generate());
+```
+
+```text
+Adventurous Crimson Mango
+```
